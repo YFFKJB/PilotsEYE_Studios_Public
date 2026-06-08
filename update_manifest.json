@@ -2,12 +2,12 @@
   "schema_version": 1,
   "channel": "stable",
   "software": {
-    "version": "2.0.1",
-    "download_url": "https://github.com/YFFKJB/PilotsEYE_Studios_Public/releases/download/v2.0.1/PilotsEYE.exe",
-    "sha256": "B4FA4F359EB64C1CC0444689B344E291ACFC30B3D5CE1C255321433F16EF5D4C",
-    "file_size": 82681050,
-    "release_date": "2026-05-07",
-    "release_notes": "PilotsEYE Studio v2.0.1\n\n- 界面：移除「监控」页及 SimVar 调试探针相关代码\n- 设置：检测到新版本时，侧栏「设置」与「检查更新」旁显示绿色提醒点\n- 设置：移除「重新连接模拟器」按钮（连接由后台自动维护）\n- 设备：TRIM CAN 配平转速区新增「配平轮启用」开关；关闭时停止 CAN 电机输出",
+    "version": "2.0.2",
+    "download_url": "https://github.com/YFFKJB/PilotsEYE_Studios_Public/releases/download/v2.0.2/PilotsEYE.exe",
+    "sha256": "B1C35C21A924C03F69D74AF7E12326B6ACE6A359A907A3A247598321D55463E4",
+    "file_size": 82751378,
+    "release_date": "2026-06-08",
+    "release_notes": "PilotsEYE Studio v2.0.2\n\n- 反推门控优化：X-Plane Zibo 油门杆只要在慢车区（前推行程 ≤3%）即可拉起反推，不再强制依赖游戏 thrust_lever_idle 信号；解决物理杆回不到精确零位时反推拉不起来的问题。阈值可在 profile 的 gate_threshold_normalized 中调整。\n- 设备链路与稳定性改进。",
     "min_version": "1.0.0"
   },
   "firmware": null

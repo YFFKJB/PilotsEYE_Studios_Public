@@ -1,13 +1,13 @@
-﻿{
+{
   "schema_version": 1,
   "channel": "stable",
   "software": {
-    "version": "2.0.2",
-    "download_url": "https://github.com/YFFKJB/PilotsEYE_Studios_Public/releases/download/v2.0.2/PilotsEYE.exe",
-    "sha256": "B1C35C21A924C03F69D74AF7E12326B6ACE6A359A907A3A247598321D55463E4",
-    "file_size": 82751378,
-    "release_date": "2026-06-08",
-    "release_notes": "PilotsEYE Studio v2.0.2\n\n- 反推门控优化：X-Plane Zibo 油门杆只要在慢车区（前推行程 ≤3%）即可拉起反推，不再强制依赖游戏 thrust_lever_idle 信号；解决物理杆回不到精确零位时反推拉不起来的问题。阈值可在 profile 的 gate_threshold_normalized 中调整。\n- 设备链路与稳定性改进。",
+    "version": "2.0.3",
+    "download_url": "https://github.com/YFFKJB/PilotsEYE_Studios_Public/releases/download/v2.0.3/PilotsEYE.exe",
+    "sha256": "3953689A1E98AAC30A5360EBF6039D668D80642630CCE9BA6DAB69C481574FDE",
+    "file_size": 82923314,
+    "release_date": "2026-08-21",
+    "release_notes": "PilotsEYE Studio v2.0.3\n\n- 737 油门台：MSFS 使用 SimConnect + PMDG NG3 SDK 直连，无需安装 MobiFlight WASM。\n- 支持 MSFS PMDG 737、iFly 737 MAX，以及 X-Plane Zibo 737-800。\n- 保留反推慢车区门控与自动油门电机跟随。",
     "min_version": "1.0.0"
   },
   "firmware": null

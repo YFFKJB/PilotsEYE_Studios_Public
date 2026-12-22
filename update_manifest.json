@@ -3,13 +3,13 @@
     "channel":  "stable",
     "firmware":  null,
     "software":  {
-                     "release_notes":  "PilotsEYE Studio v2.1.1\n\n本次更新重点优化 737 油门台在 MSFS 与 X-Plane 下的联动体验与软件易用性：\n\n- 自动油门与响应优化：大幅缩短指令传输与模拟器同步延迟，双杆跟随更平滑顺手；修复 X-Plane Zibo 737 断开自动油门后偶发手柄无法立即释放的问题。\n- 减速板自动逻辑完善：完整支持 MSFS PMDG 737、MSFS iFly 737 MAX 与 X-Plane Zibo 737 的着陆/中断起飞自动全展，以及预位/半程挡位自动回零与及时释放，避免着陆后电机长时间顶住手柄。\n- 固件升级体验升级：设备固件更新速度显著提升（约缩短至十余秒），支持直接将固件文件拖拽到软件窗口内选择升级。\n- 界面与语言：新增中/英文界面切换；检查更新与安装提示改为窗口内轻提示，不再弹出系统对话框。\n- 兼容性说明：支持 MSFS（PMDG 737、iFly 737 MAX）与 X-Plane（Zibo 737-800），并向下兼容早期版本固件的油门台设备。",
-                     "download_url":  "https://github.com/YFFKJB/PilotsEYE_Studios_Public/releases/download/v2.1.1/PilotsEYE.exe",
-                     "release_notes_en":  "PilotsEYE Studio v2.1.1\n\nThis update improves 737 Throttle Quadrant responsiveness, speedbrake automation, and usability across MSFS and X-Plane:\n\n- Autothrottle \u0026 Responsiveness: Lowered control and simulator sync latency for smoother dual-lever tracking; fixed an issue where levers could stay engaged after disconnecting A/T in X-Plane Zibo 737.\n- Speedbrake Automation: Improved automatic full-deploy on landing/RTO and auto-retract from armed or partial positions across MSFS PMDG 737, MSFS iFly 737 MAX, and X-Plane Zibo 737, with faster motor release after travel.\n- Faster Firmware Updates: Significantly faster in-app firmware updates, plus drag-and-drop firmware file selection.\n- Interface \u0026 Languages: Added Chinese / English UI language switching, and replaced system popups with in-window update notifications.\n- Compatibility: Supports MSFS (PMDG 737, iFly 737 MAX) and X-Plane (Zibo 737-800), with backward compatibility for earlier throttle firmware versions.",
+                     "release_notes":  "新增设备固件在线更新与顶部主动提醒；支持多设备独立固件管理；优化设备配置页更新提示与交互体验。",
+                     "download_url":  "https://github.com/YFFKJB/PilotsEYE_Studios_Public/releases/download/v2.1.2/PilotsEYE.exe",
+                     "release_notes_en":  "Added online device firmware updates with proactive top notifications; added per-device firmware management; polished Device Config tab indicators and UX.",
                      "min_version":  "1.0.0",
-                     "file_size":  83620485,
-                     "version":  "2.1.1",
+                     "file_size":  83707443,
+                     "version":  "2.1.2",
                      "release_date":  "2026-12-22",
-                     "sha256":  "184A0D5B758260AA3084828E332B729841DBAFC1AA39964A24EAEE83C5DA06C2"
+                     "sha256":  "D41A398BE833EEDF298FEBD483BF902A4EE92FB5AB6120AA2C3A34EAF6A8E577"
                  }
 }

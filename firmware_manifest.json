@@ -1,0 +1,22 @@
+{
+    "schema_version":  1,
+    "channel":  "stable",
+    "devices":  {
+                    "Throttle":  {
+                                     "device_type_id":  1847,
+                                     "version":  "2.2.0",
+                                     "format":  "pefw",
+                                     "hw_revisions":  [
+                                                          1
+                                                      ],
+                                     "min_fw_version":  "2.1.7",
+                                     "min_host_version":  "2.1.2",
+                                     "download_url":  "https://github.com/YFFKJB/PilotsEYE_Studios_Public/releases/download/fw-throttle-v2.2.0/ThrottleDevice_v2.2.0.pefw",
+                                     "sha256":  "89d2f0678d892e160b9b140fd38c955c5b324bd50a56c083db4d8503d45824a9",
+                                     "file_size":  483520,
+                                     "release_date":  "2026-12-25",
+                                     "release_notes":  "配平轮控制升级为 0xCD 限流梯形位置模式：加速 80 RPM/s、减速 40 RPM/s、最高转速 600 RPM、硬件限流 600 mA，显著降低启停冲击与齿轮间隙晃动。建议配合 PilotsEYE Studio v2.1.4 使用。",
+                                     "release_notes_en":  "Upgraded trim wheel control to 0xCD current-limited trapezoidal position mode: accel 80 RPM/s, decel 40 RPM/s, max speed 600 RPM, current limit 600 mA, significantly reducing start/stop shock and gear backlash oscillation. Recommended with PilotsEYE Studio v2.1.4."
+                                 }
+                }
+}
